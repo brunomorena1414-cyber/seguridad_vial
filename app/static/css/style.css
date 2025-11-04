@@ -1,0 +1,118 @@
+/* 🎨 Estilo negro y violeta luminoso */
+body {
+    background-color: #0b0014;
+    color: #e6e1ff;
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* 🌈 Navbar */
+nav {
+    background-color: #3a0075;
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+    box-shadow: 0 0 10px #c77dff;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: color 0.3s, text-shadow 0.3s;
+}
+
+nav a:hover {
+    color: #c77dff;
+    text-shadow: 0 0 10px #c77dff;
+}
+
+/* 🦋 Contenido */
+main {
+    padding: 40px;
+    text-align: center;
+}
+
+/* 💜 Footer */
+footer {
+    background-color: #1a0033;
+    color: #c77dff;
+    text-align: center;
+    padding: 20px 0;
+    box-shadow: 0 -2px 10px #3a0075;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+
+/* 📱 Responsive */
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+    }
+    nav a {
+        margin: 10px 0;
+    }
+}
+
+
+
+
+
+
+/* 🌈 Botones del menú estilo negro, violeta y rosado oscuro */
+nav a {
+    background: linear-gradient(90deg, #5e17eb, #b30073); /* violeta -> rosado oscuro */
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 10px;
+    padding: 10px 20px;
+    font-weight: bold;
+    border-radius: 25px;
+    box-shadow: 0 0 10px rgba(179, 0, 115, 0.5); /* sombra rosado oscuro */
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background: linear-gradient(90deg, #b30073, #5e17eb); /* rosado oscuro -> violeta */
+    color: #fff;
+    box-shadow: 0 0 20px #b30073, 0 0 40px #5e17eb;
+    transform: scale(1.05);
+}
+
+
+
+.bg-purple-footer {
+    background-color: #3a0075; /* violeta */
+    box-shadow: 0 -2px 10px #b30073; /* borde luminoso rosado */
+}
+
+
+
+/* Navbar principal */
+.navbar {
+    background-color: #3a0075 !important; /* mismo violeta que el footer */
+}
+
+/* Botones de la barra superior */
+.navbar-nav .nav-link {
+    background-color: #3a0075;
+    border: 2px solid #ff00a0; /* rosado fuerte luminoso */
+    color: #ffffff !important;
+    margin: 0 8px;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    box-shadow: 0 0 10px #ff00a0;
+    transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    background-color: #b30073; /* violeta más claro en hover */
+    box-shadow: 0 0 20px #ff00a0, 0 0 30px #b30073;
+    transform: scale(1.05);
+    color: #fff !important;
+}
+

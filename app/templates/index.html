@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block content %}
+  
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Seguridad Vial</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <!-- 🔝 Barra de navegación -->
+    <nav>
+        <a href="{{ url_for('index') }}">INICIO</a>
+        <a href="#">INTRODUCCIÓN</a>
+        <a href="#">SUSTANCIAS AL VOLANTE</a>
+        <a href="#">CONSECUENCIAS</a>
+        
+    </nav>
+
+    <!-- 💡 Contenido -->
+    <main>
+        <h1>Aprendé a Conducir con Seguridad  🚦</h1>
+        <p>Proyecto educativo con conciencia, responsabilidad y prevención.</p>
+    </main>
+
+    <!-- 🔮 Pie de página -->
+    <footer>
+        <p>Autores: <strong>Bruno Morena</strong></p>
+        <p>📷 Instagram | 📘 Facebook | ▶️ YouTube | 🧵 Threads | 🎵 TikTok | ✉️ Gmail</p>
+    </footer>
+</body>
+</html>
+
+{% endblock %}
